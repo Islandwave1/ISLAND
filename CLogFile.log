@@ -1,0 +1,695 @@
+01/09 21:18:20 /////////////////////////////////////////////////////////////////
+01/09 21:18:20                         Start Poker                              
+01/09 21:18:20 /////////////////////////////////////////////////////////////////
+01/09 21:18:20 Start Read Thread
+01/09 21:18:20 Open Poker Client
+01/09 21:18:20 SDL->POKER : 20011 
+01/09 21:18:20 Read Thread Before ReadFile handle: 23c
+01/09 21:18:24 Read Thread Breaking
+01/09 21:18:24 Read Thread After while
+01/09 21:19:34 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+01/09 21:19:34 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+01/09 21:19:34 ReadSdlsIPandPort : not defined port, use default = 7800
+01/09 21:19:34 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+01/09 21:19:34 switch(dwReqReply)
+01/09 21:19:34 OK
+01/09 21:19:35 SRV -> SDL : UpgradePeriod is - 1209600
+01/09 21:19:35 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+01/09 21:19:35 SDL->POKER : 20010 
+01/09 21:19:35 Send to pipe failed!!!!
+01/09 21:19:36 Nothing to Update
+01/09 21:19:36 SDL->POKER : 20000 0
+01/09 21:19:36 Send to pipe failed!!!!
+01/09 21:19:37 /////////////////////////////////////////////////////////////////
+01/09 21:19:37                         Exit Poker                               
+01/09 21:19:37 /////////////////////////////////////////////////////////////////
+
+
+02/09 12:55:15 /////////////////////////////////////////////////////////////////
+02/09 12:55:15                         Start Poker                              
+02/09 12:55:15 /////////////////////////////////////////////////////////////////
+02/09 12:55:15 Start Read Thread
+02/09 12:55:15 Open Poker Client
+02/09 12:55:15 SDL->POKER : 20011 
+02/09 12:55:15 Read Thread Before ReadFile handle: 58
+02/09 12:56:28 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+02/09 12:56:28 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+02/09 12:56:28 ReadSdlsIPandPort : not defined port, use default = 7800
+02/09 12:56:28 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+02/09 12:56:28 switch(dwReqReply)
+02/09 12:56:28 OK
+02/09 12:56:28 SRV -> SDL : UpgradePeriod is - 1209600
+02/09 12:56:29 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+02/09 12:56:29 SDL->POKER : 20010 
+02/09 12:56:30 Nothing to Update
+02/09 12:56:30 SDL->POKER : 20000 0
+02/09 12:56:31 /////////////////////////////////////////////////////////////////
+02/09 12:56:31                         Exit Poker                               
+02/09 12:56:31 /////////////////////////////////////////////////////////////////
+
+
+02/09 12:56:31 /////////////////////////////////////////////////////////////////
+02/09 12:56:31                         Start Poker                              
+02/09 12:56:31 /////////////////////////////////////////////////////////////////
+02/09 12:56:31 Start Read Thread
+02/09 12:56:31 Open Poker Client
+02/09 12:56:31 SDL->POKER : 20011 
+02/09 12:56:31 Read Thread Before ReadFile handle: 208
+02/09 12:56:34 Read Thread Breaking
+02/09 12:56:34 Read Thread After while
+02/09 12:57:45 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+02/09 12:57:45 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+02/09 12:57:45 ReadSdlsIPandPort : not defined port, use default = 7800
+02/09 12:57:45 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+02/09 12:57:45 switch(dwReqReply)
+02/09 12:57:45 OK
+02/09 12:57:45 SRV -> SDL : UpgradePeriod is - 1209600
+02/09 12:57:46 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+02/09 12:57:46 SDL->POKER : 20010 
+02/09 12:57:46 Send to pipe failed!!!!
+02/09 12:57:47 Nothing to Update
+02/09 12:57:47 SDL->POKER : 20000 0
+02/09 12:57:47 Send to pipe failed!!!!
+02/09 12:57:48 /////////////////////////////////////////////////////////////////
+02/09 12:57:48                         Exit Poker                               
+02/09 12:57:48 /////////////////////////////////////////////////////////////////
+
+
+02/09 17:05:07 /////////////////////////////////////////////////////////////////
+02/09 17:05:07                         Start Poker                              
+02/09 17:05:07 /////////////////////////////////////////////////////////////////
+02/09 17:05:07 Start Read Thread
+02/09 17:05:07 Open Poker Client
+02/09 17:05:07 SDL->POKER : 20011 
+02/09 17:05:08 Read Thread Before ReadFile handle: 218
+02/09 17:06:21 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+02/09 17:06:21 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+02/09 17:06:21 ReadSdlsIPandPort : not defined port, use default = 7800
+02/09 17:06:21 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+02/09 17:06:21 switch(dwReqReply)
+02/09 17:06:21 OK
+02/09 17:06:21 SRV -> SDL : UpgradePeriod is - 1209600
+02/09 17:06:21 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+02/09 17:06:22 SDL->POKER : 20010 
+02/09 17:06:23 Nothing to Update
+02/09 17:06:23 SDL->POKER : 20000 0
+02/09 17:06:24 /////////////////////////////////////////////////////////////////
+02/09 17:06:24                         Exit Poker                               
+02/09 17:06:24 /////////////////////////////////////////////////////////////////
+
+
+02/09 17:06:24 /////////////////////////////////////////////////////////////////
+02/09 17:06:24                         Start Poker                              
+02/09 17:06:24 /////////////////////////////////////////////////////////////////
+02/09 17:06:24 Start Read Thread
+02/09 17:06:24 Open Poker Client
+02/09 17:06:24 SDL->POKER : 20011 
+02/09 17:06:24 Read Thread Before ReadFile handle: 218
+02/09 17:06:27 Read Thread Breaking
+02/09 17:06:27 Read Thread After while
+02/09 17:07:38 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+02/09 17:07:38 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+02/09 17:07:38 ReadSdlsIPandPort : not defined port, use default = 7800
+02/09 17:07:38 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+02/09 17:07:38 switch(dwReqReply)
+02/09 17:07:38 OK
+02/09 17:07:38 SRV -> SDL : UpgradePeriod is - 1209600
+02/09 17:07:39 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+02/09 17:07:39 SDL->POKER : 20010 
+02/09 17:07:39 Send to pipe failed!!!!
+02/09 17:07:40 Nothing to Update
+02/09 17:07:40 SDL->POKER : 20000 0
+02/09 17:07:40 Send to pipe failed!!!!
+02/09 17:07:41 /////////////////////////////////////////////////////////////////
+02/09 17:07:41                         Exit Poker                               
+02/09 17:07:41 /////////////////////////////////////////////////////////////////
+
+
+03/09 22:55:33 /////////////////////////////////////////////////////////////////
+03/09 22:55:33                         Start Poker                              
+03/09 22:55:33 /////////////////////////////////////////////////////////////////
+03/09 22:55:33 Start Read Thread
+03/09 22:55:33 Open Poker Client
+03/09 22:55:33 SDL->POKER : 20011 
+03/09 22:55:33 Read Thread Before ReadFile handle: 21c
+03/09 22:56:47 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+03/09 22:56:47 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+03/09 22:56:47 ReadSdlsIPandPort : not defined port, use default = 7800
+03/09 22:56:47 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+03/09 22:56:48 switch(dwReqReply)
+03/09 22:56:48 OK
+03/09 22:56:48 SRV -> SDL : UpgradePeriod is - 1209600
+03/09 22:56:48 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+03/09 22:56:49 SDL->POKER : 20010 
+03/09 22:56:49 Nothing to Update
+03/09 22:56:50 SDL->POKER : 20000 0
+03/09 22:56:50 /////////////////////////////////////////////////////////////////
+03/09 22:56:50                         Exit Poker                               
+03/09 22:56:50 /////////////////////////////////////////////////////////////////
+
+
+04/09 10:30:57 /////////////////////////////////////////////////////////////////
+04/09 10:30:57                         Start Poker                              
+04/09 10:30:57 /////////////////////////////////////////////////////////////////
+04/09 10:30:57 Start Read Thread
+04/09 10:30:57 Open Poker Client
+04/09 10:30:57 SDL->POKER : 20011 
+04/09 10:30:58 Read Thread Before ReadFile handle: 224
+04/09 10:32:13 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+04/09 10:32:13 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+04/09 10:32:13 ReadSdlsIPandPort : not defined port, use default = 7800
+04/09 10:32:13 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+04/09 10:32:13 switch(dwReqReply)
+04/09 10:32:13 OK
+04/09 10:32:14 SRV -> SDL : UpgradePeriod is - 1209600
+04/09 10:32:14 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+04/09 10:32:14 SDL->POKER : 20010 
+04/09 10:32:15 Nothing to Update
+04/09 10:32:15 SDL->POKER : 20000 0
+04/09 10:32:16 /////////////////////////////////////////////////////////////////
+04/09 10:32:16                         Exit Poker                               
+04/09 10:32:16 /////////////////////////////////////////////////////////////////
+
+
+08/09 15:47:05 /////////////////////////////////////////////////////////////////
+08/09 15:47:05                         Start Poker                              
+08/09 15:47:05 /////////////////////////////////////////////////////////////////
+08/09 15:47:05 Start Read Thread
+08/09 15:47:05 Open Poker Client
+08/09 15:47:05 SDL->POKER : 20011 
+08/09 15:47:05 Read Thread Before ReadFile handle: 220
+08/09 15:48:20 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+08/09 15:48:20 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+08/09 15:48:20 ReadSdlsIPandPort : not defined port, use default = 7800
+08/09 15:48:20 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+08/09 15:48:20 switch(dwReqReply)
+08/09 15:48:20 OK
+08/09 15:48:20 SRV -> SDL : UpgradePeriod is - 1209600
+08/09 15:48:21 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+08/09 15:48:21 SDL->POKER : 20010 
+08/09 15:48:22 Nothing to Update
+08/09 15:48:22 SDL->POKER : 20000 0
+08/09 15:48:23 /////////////////////////////////////////////////////////////////
+08/09 15:48:23                         Exit Poker                               
+08/09 15:48:23 /////////////////////////////////////////////////////////////////
+
+
+12/09 09:52:37 /////////////////////////////////////////////////////////////////
+12/09 09:52:37                         Start Poker                              
+12/09 09:52:37 /////////////////////////////////////////////////////////////////
+12/09 09:52:37 Start Read Thread
+12/09 09:52:37 Open Poker Client
+12/09 09:52:37 SDL->POKER : 20011 
+12/09 09:52:37 Read Thread Before ReadFile handle: 21c
+12/09 09:53:51 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+12/09 09:53:52 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+12/09 09:53:52 ReadSdlsIPandPort : not defined port, use default = 7800
+12/09 09:53:52 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+12/09 09:53:52 switch(dwReqReply)
+12/09 09:53:52 OK
+12/09 09:53:52 SRV -> SDL : UpgradePeriod is - 1209600
+12/09 09:53:52 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+12/09 09:53:53 SDL->POKER : 20010 
+12/09 09:53:53 Nothing to Update
+12/09 09:53:54 SDL->POKER : 20000 0
+12/09 09:53:54 /////////////////////////////////////////////////////////////////
+12/09 09:53:54                         Exit Poker                               
+12/09 09:53:54 /////////////////////////////////////////////////////////////////
+
+
+16/09 13:26:52 /////////////////////////////////////////////////////////////////
+16/09 13:26:52                         Start Poker                              
+16/09 13:26:52 /////////////////////////////////////////////////////////////////
+16/09 13:26:52 Start Read Thread
+16/09 13:26:52 Open Poker Client
+16/09 13:26:52 SDL->POKER : 20011 
+16/09 13:26:53 Read Thread Before ReadFile handle: 21c
+16/09 13:28:07 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+16/09 13:28:07 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+16/09 13:28:07 ReadSdlsIPandPort : not defined port, use default = 7800
+16/09 13:28:07 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+16/09 13:28:08 switch(dwReqReply)
+16/09 13:28:08 OK
+16/09 13:28:08 SRV -> SDL : UpgradePeriod is - 1209600
+16/09 13:28:08 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+16/09 13:28:09 SDL->POKER : 20010 
+16/09 13:28:09 Nothing to Update
+16/09 13:28:10 SDL->POKER : 20000 0
+16/09 13:28:10 /////////////////////////////////////////////////////////////////
+16/09 13:28:10                         Exit Poker                               
+16/09 13:28:10 /////////////////////////////////////////////////////////////////
+
+
+18/09 12:46:18 /////////////////////////////////////////////////////////////////
+18/09 12:46:18                         Start Poker                              
+18/09 12:46:18 /////////////////////////////////////////////////////////////////
+18/09 12:46:18 Start Read Thread
+18/09 12:46:18 Open Poker Client
+18/09 12:46:18 SDL->POKER : 20011 
+18/09 12:46:19 Read Thread Before ReadFile handle: 220
+18/09 12:47:33 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+18/09 12:47:33 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+18/09 12:47:33 ReadSdlsIPandPort : not defined port, use default = 7800
+18/09 12:47:33 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+18/09 12:47:34 switch(dwReqReply)
+18/09 12:47:34 OK
+18/09 12:47:34 SRV -> SDL : UpgradePeriod is - 1209600
+18/09 12:47:34 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+18/09 12:47:35 SDL->POKER : 20010 
+18/09 12:47:35 Nothing to Update
+18/09 12:47:36 SDL->POKER : 20000 0
+18/09 12:47:36 /////////////////////////////////////////////////////////////////
+18/09 12:47:36                         Exit Poker                               
+18/09 12:47:36 /////////////////////////////////////////////////////////////////
+
+
+20/09 13:15:08 /////////////////////////////////////////////////////////////////
+20/09 13:15:08                         Start Poker                              
+20/09 13:15:08 /////////////////////////////////////////////////////////////////
+20/09 13:15:08 Start Read Thread
+20/09 13:15:08 Open Poker Client
+20/09 13:15:08 SDL->POKER : 20011 
+20/09 13:15:08 Read Thread Before ReadFile handle: 21c
+20/09 13:16:23 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+20/09 13:16:23 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+20/09 13:16:23 ReadSdlsIPandPort : not defined port, use default = 7800
+20/09 13:16:23 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+20/09 13:16:24 switch(dwReqReply)
+20/09 13:16:24 OK
+20/09 13:16:24 SRV -> SDL : UpgradePeriod is - 1209600
+20/09 13:16:24 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+20/09 13:16:25 SDL->POKER : 20010 
+20/09 13:16:25 Nothing to Update
+20/09 13:16:26 SDL->POKER : 20000 0
+20/09 13:16:26 /////////////////////////////////////////////////////////////////
+20/09 13:16:26                         Exit Poker                               
+20/09 13:16:26 /////////////////////////////////////////////////////////////////
+
+
+22/09 12:41:05 /////////////////////////////////////////////////////////////////
+22/09 12:41:05                         Start Poker                              
+22/09 12:41:05 /////////////////////////////////////////////////////////////////
+22/09 12:41:05 Start Read Thread
+22/09 12:41:05 Open Poker Client
+22/09 12:41:05 SDL->POKER : 20011 
+22/09 12:41:05 Read Thread Before ReadFile handle: 220
+22/09 12:42:20 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+22/09 12:42:20 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+22/09 12:42:20 ReadSdlsIPandPort : not defined port, use default = 7800
+22/09 12:42:20 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+22/09 12:42:21 switch(dwReqReply)
+22/09 12:42:21 OK
+22/09 12:42:21 SRV -> SDL : UpgradePeriod is - 1209600
+22/09 12:42:21 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+22/09 12:42:22 SDL->POKER : 20010 
+22/09 12:42:22 Nothing to Update
+22/09 12:42:23 SDL->POKER : 20000 0
+22/09 12:42:23 /////////////////////////////////////////////////////////////////
+22/09 12:42:23                         Exit Poker                               
+22/09 12:42:23 /////////////////////////////////////////////////////////////////
+
+
+25/09 23:17:21 /////////////////////////////////////////////////////////////////
+25/09 23:17:21                         Start Poker                              
+25/09 23:17:21 /////////////////////////////////////////////////////////////////
+25/09 23:17:21 Start Read Thread
+25/09 23:17:21 Open Poker Client
+25/09 23:17:21 SDL->POKER : 20011 
+25/09 23:17:21 Read Thread Before ReadFile handle: 220
+25/09 23:18:35 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+25/09 23:18:35 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+25/09 23:18:35 ReadSdlsIPandPort : not defined port, use default = 7800
+25/09 23:18:35 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+25/09 23:18:35 switch(dwReqReply)
+25/09 23:18:35 OK
+25/09 23:18:36 SRV -> SDL : UpgradePeriod is - 1209600
+25/09 23:18:36 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+25/09 23:18:36 SDL->POKER : 20010 
+25/09 23:18:37 Nothing to Update
+25/09 23:18:37 SDL->POKER : 20000 0
+25/09 23:18:38 /////////////////////////////////////////////////////////////////
+25/09 23:18:38                         Exit Poker                               
+25/09 23:18:38 /////////////////////////////////////////////////////////////////
+
+
+26/09 13:32:21 /////////////////////////////////////////////////////////////////
+26/09 13:32:21                         Start Poker                              
+26/09 13:32:21 /////////////////////////////////////////////////////////////////
+26/09 13:32:21 Start Read Thread
+26/09 13:32:21 Open Poker Client
+26/09 13:32:21 SDL->POKER : 20011 
+26/09 13:32:22 Read Thread Before ReadFile handle: 214
+26/09 13:33:37 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+26/09 13:33:37 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+26/09 13:33:37 ReadSdlsIPandPort : not defined port, use default = 7800
+26/09 13:33:37 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+26/09 13:33:37 switch(dwReqReply)
+26/09 13:33:37 OK
+26/09 13:33:37 SRV -> SDL : UpgradePeriod is - 1209600
+26/09 13:33:38 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+26/09 13:33:38 SDL->POKER : 20010 
+26/09 13:33:39 Nothing to Update
+26/09 13:33:39 SDL->POKER : 20000 0
+26/09 13:33:40 /////////////////////////////////////////////////////////////////
+26/09 13:33:40                         Exit Poker                               
+26/09 13:33:40 /////////////////////////////////////////////////////////////////
+
+
+30/09 10:12:40 /////////////////////////////////////////////////////////////////
+30/09 10:12:40                         Start Poker                              
+30/09 10:12:40 /////////////////////////////////////////////////////////////////
+30/09 10:12:40 Start Read Thread
+30/09 10:12:40 Open Poker Client
+30/09 10:12:40 SDL->POKER : 20011 
+30/09 10:12:41 Read Thread Before ReadFile handle: 224
+30/09 10:13:56 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+30/09 10:13:56 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+30/09 10:13:56 ReadSdlsIPandPort : not defined port, use default = 7800
+30/09 10:13:56 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+30/09 10:13:56 switch(dwReqReply)
+30/09 10:13:56 OK
+30/09 10:13:56 SRV -> SDL : UpgradePeriod is - 1209600
+30/09 10:13:57 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+30/09 10:13:57 SDL->POKER : 20010 
+30/09 10:13:58 Nothing to Update
+30/09 10:13:58 SDL->POKER : 20000 0
+30/09 10:13:59 /////////////////////////////////////////////////////////////////
+30/09 10:13:59                         Exit Poker                               
+30/09 10:13:59 /////////////////////////////////////////////////////////////////
+
+
+02/10 22:43:25 /////////////////////////////////////////////////////////////////
+02/10 22:43:25                         Start Poker                              
+02/10 22:43:25 /////////////////////////////////////////////////////////////////
+02/10 22:43:25 Start Read Thread
+02/10 22:43:25 Open Poker Client
+02/10 22:43:25 SDL->POKER : 20011 
+02/10 22:43:26 Read Thread Before ReadFile handle: 230
+02/10 22:44:41 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+02/10 22:44:41 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+02/10 22:44:41 ReadSdlsIPandPort : not defined port, use default = 7800
+02/10 22:44:41 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+02/10 22:44:41 switch(dwReqReply)
+02/10 22:44:41 OK
+02/10 22:44:41 SRV -> SDL : UpgradePeriod is - 1209600
+02/10 22:44:42 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+02/10 22:44:42 SDL->POKER : 20010 
+02/10 22:44:43 Nothing to Update
+02/10 22:44:43 SDL->POKER : 20000 0
+02/10 22:44:44 /////////////////////////////////////////////////////////////////
+02/10 22:44:44                         Exit Poker                               
+02/10 22:44:44 /////////////////////////////////////////////////////////////////
+
+
+16/10 19:58:15 /////////////////////////////////////////////////////////////////
+16/10 19:58:15                         Start Poker                              
+16/10 19:58:15 /////////////////////////////////////////////////////////////////
+16/10 19:58:15 Start Read Thread
+16/10 19:58:15 Open Poker Client
+16/10 19:58:15 SDL->POKER : 20011 
+16/10 19:58:15 Read Thread Before ReadFile handle: 21c
+16/10 19:59:30 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+16/10 19:59:30 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+16/10 19:59:30 ReadSdlsIPandPort : not defined port, use default = 7800
+16/10 19:59:30 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+16/10 19:59:30 switch(dwReqReply)
+16/10 19:59:30 OK
+16/10 19:59:31 SRV -> SDL : UpgradePeriod is - 1209600
+16/10 19:59:31 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.38-1000$@$
+16/10 19:59:31 SDL->POKER : 20010 
+16/10 19:59:32 Nothing to Update
+16/10 19:59:32 SDL->POKER : 20000 0
+16/10 19:59:33 /////////////////////////////////////////////////////////////////
+16/10 19:59:33                         Exit Poker                               
+16/10 19:59:33 /////////////////////////////////////////////////////////////////
+
+
+29/10 09:00:44 /////////////////////////////////////////////////////////////////
+29/10 09:00:44                         Start Poker                              
+29/10 09:00:44 /////////////////////////////////////////////////////////////////
+29/10 09:00:44 Start Read Thread
+29/10 09:00:44 Open Poker Client
+29/10 09:00:44 SDL->POKER : 20011 
+29/10 09:00:45 Read Thread Before ReadFile handle: 214
+29/10 09:00:57 Read Thread Breaking
+29/10 09:00:57 Read Thread After while
+29/10 09:00:57 /////////////////////////////////////////////////////////////////
+29/10 09:00:57                         Start Poker                              
+29/10 09:00:57 /////////////////////////////////////////////////////////////////
+29/10 09:00:57 Start Read Thread
+29/10 09:00:57 Open Poker Client
+29/10 09:00:57 SDL->POKER : 20011 
+29/10 09:00:57 Read Thread Before ReadFile handle: 224
+29/10 09:01:06 Read Thread Breaking
+29/10 09:01:06 Read Thread After while
+29/10 09:01:27 /////////////////////////////////////////////////////////////////
+29/10 09:01:27                         Start Poker                              
+29/10 09:01:27 /////////////////////////////////////////////////////////////////
+29/10 09:01:27 Start Read Thread
+29/10 09:01:27 Read Thread Before ReadFile handle: 23c
+29/10 09:01:28 Open Poker Client
+29/10 09:01:28 SDL->POKER : 20011 
+29/10 09:02:44 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+29/10 09:02:44 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+29/10 09:02:44 ReadSdlsIPandPort : not defined port, use default = 7800
+29/10 09:02:44 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+29/10 09:02:45 switch(dwReqReply)
+29/10 09:02:45 OK
+29/10 09:02:45 SRV -> SDL : UpgradePeriod is - 1209600
+29/10 09:02:45 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.39-0000$@$
+29/10 09:02:46 SDL->POKER : 20010 
+29/10 09:02:46 Nothing to Update
+29/10 09:02:47 SDL->POKER : 20000 0
+29/10 09:02:47 /////////////////////////////////////////////////////////////////
+29/10 09:02:47                         Exit Poker                               
+29/10 09:02:47 /////////////////////////////////////////////////////////////////
+
+
+01/11 17:50:24 /////////////////////////////////////////////////////////////////
+01/11 17:50:24                         Start Poker                              
+01/11 17:50:24 /////////////////////////////////////////////////////////////////
+01/11 17:50:24 Start Read Thread
+01/11 17:50:24 Open Poker Client
+01/11 17:50:24 SDL->POKER : 20011 
+01/11 17:50:25 Read Thread Before ReadFile handle: 238
+01/11 17:51:41 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+01/11 17:51:41 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+01/11 17:51:41 ReadSdlsIPandPort : not defined port, use default = 7800
+01/11 17:51:41 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+01/11 17:51:41 switch(dwReqReply)
+01/11 17:51:41 OK
+01/11 17:51:42 SRV -> SDL : UpgradePeriod is - 1209600
+01/11 17:51:42 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.39-0000$@$
+01/11 17:51:42 SDL->POKER : 20010 
+01/11 17:51:43 Nothing to Update
+01/11 17:51:43 SDL->POKER : 20000 0
+01/11 17:51:44 /////////////////////////////////////////////////////////////////
+01/11 17:51:44                         Exit Poker                               
+01/11 17:51:44 /////////////////////////////////////////////////////////////////
+
+
+02/11 12:15:07 /////////////////////////////////////////////////////////////////
+02/11 12:15:07                         Start Poker                              
+02/11 12:15:07 /////////////////////////////////////////////////////////////////
+02/11 12:15:07 Start Read Thread
+02/11 12:15:07 Open Poker Client
+02/11 12:15:07 SDL->POKER : 20011 
+02/11 12:15:07 Read Thread Before ReadFile handle: 21c
+02/11 12:16:23 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+02/11 12:16:23 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+02/11 12:16:23 ReadSdlsIPandPort : not defined port, use default = 7800
+02/11 12:16:23 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+02/11 12:16:24 switch(dwReqReply)
+02/11 12:16:24 OK
+02/11 12:16:24 SRV -> SDL : UpgradePeriod is - 1209600
+02/11 12:16:24 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.39-0000$@$
+02/11 12:16:25 SDL->POKER : 20010 
+02/11 12:16:25 Nothing to Update
+02/11 12:16:26 SDL->POKER : 20000 0
+02/11 12:16:26 /////////////////////////////////////////////////////////////////
+02/11 12:16:26                         Exit Poker                               
+02/11 12:16:26 /////////////////////////////////////////////////////////////////
+
+
+22/11 22:08:47 /////////////////////////////////////////////////////////////////
+22/11 22:08:47                         Start Poker                              
+22/11 22:08:47 /////////////////////////////////////////////////////////////////
+22/11 22:08:47 Start Read Thread
+22/11 22:08:47 Read Thread Before ReadFile handle: 238
+22/11 22:08:48 Open Poker Client
+22/11 22:08:48 SDL->POKER : 20011 
+22/11 22:09:03 Read Thread Breaking
+22/11 22:09:03 Read Thread After while
+22/11 22:09:05 /////////////////////////////////////////////////////////////////
+22/11 22:09:05                         Start Poker                              
+22/11 22:09:05 /////////////////////////////////////////////////////////////////
+22/11 22:09:05 Start Read Thread
+22/11 22:09:05 Open Poker Client
+22/11 22:09:05 SDL->POKER : 20011 
+22/11 22:09:05 Read Thread Before ReadFile handle: 210
+22/11 22:09:14 Read Thread Breaking
+22/11 22:09:14 Read Thread After while
+22/11 22:09:37 /////////////////////////////////////////////////////////////////
+22/11 22:09:37                         Start Poker                              
+22/11 22:09:37 /////////////////////////////////////////////////////////////////
+22/11 22:09:37 Start Read Thread
+22/11 22:09:38 Read Thread Before ReadFile handle: 234
+22/11 22:09:38 Open Poker Client
+22/11 22:09:38 SDL->POKER : 20011 
+22/11 22:10:55 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+22/11 22:10:55 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+22/11 22:10:55 ReadSdlsIPandPort : not defined port, use default = 7800
+22/11 22:10:55 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+22/11 22:10:55 switch(dwReqReply)
+22/11 22:10:55 OK
+22/11 22:10:56 SRV -> SDL : UpgradePeriod is - 1209600
+22/11 22:10:56 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.39-1000$@$
+22/11 22:10:56 SDL->POKER : 20010 
+22/11 22:10:57 Nothing to Update
+22/11 22:10:57 SDL->POKER : 20000 0
+22/11 22:10:58 /////////////////////////////////////////////////////////////////
+22/11 22:10:58                         Exit Poker                               
+22/11 22:10:58 /////////////////////////////////////////////////////////////////
+
+
+05/12 19:36:31 /////////////////////////////////////////////////////////////////
+05/12 19:36:31                         Start Poker                              
+05/12 19:36:31 /////////////////////////////////////////////////////////////////
+05/12 19:36:31 Start Read Thread
+05/12 19:36:32 Open Poker Client
+05/12 19:36:32 SDL->POKER : 20011 
+05/12 19:36:32 Read Thread Before ReadFile handle: 244
+05/12 19:37:48 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+05/12 19:37:48 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+05/12 19:37:48 ReadSdlsIPandPort : not defined port, use default = 7800
+05/12 19:37:48 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+05/12 19:37:48 switch(dwReqReply)
+05/12 19:37:48 OK
+05/12 19:37:49 SRV -> SDL : UpgradePeriod is - 1209600
+05/12 19:37:49 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.39-1000$@$
+05/12 19:37:49 SDL->POKER : 20010 
+05/12 19:37:50 Nothing to Update
+05/12 19:37:51 SDL->POKER : 20000 0
+05/12 19:37:51 /////////////////////////////////////////////////////////////////
+05/12 19:37:51                         Exit Poker                               
+05/12 19:37:51 /////////////////////////////////////////////////////////////////
+
+
+14/12 10:35:58 /////////////////////////////////////////////////////////////////
+14/12 10:35:58                         Start Poker                              
+14/12 10:35:58 /////////////////////////////////////////////////////////////////
+14/12 10:35:58 Start Read Thread
+14/12 10:35:58 Open Poker Client
+14/12 10:35:58 SDL->POKER : 20011 
+14/12 10:35:59 Read Thread Before ReadFile handle: 220
+14/12 10:37:15 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+14/12 10:37:15 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+14/12 10:37:15 ReadSdlsIPandPort : not defined port, use default = 7800
+14/12 10:37:15 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+14/12 10:37:15 switch(dwReqReply)
+14/12 10:37:15 OK
+14/12 10:37:16 SRV -> SDL : UpgradePeriod is - 1209600
+14/12 10:37:16 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.39-1000$@$
+14/12 10:37:17 SDL->POKER : 20010 
+14/12 10:37:17 Nothing to Update
+14/12 10:37:18 SDL->POKER : 20000 0
+14/12 10:37:18 /////////////////////////////////////////////////////////////////
+14/12 10:37:18                         Exit Poker                               
+14/12 10:37:18 /////////////////////////////////////////////////////////////////
+
+
+16/04 11:06:53 /////////////////////////////////////////////////////////////////
+16/04 11:06:53                         Start Poker                              
+16/04 11:06:53 /////////////////////////////////////////////////////////////////
+16/04 11:06:53 Start Read Thread
+16/04 11:06:54 Read Thread Before ReadFile handle: 24c
+16/04 11:06:54 Open Poker Client
+16/04 11:06:54 SDL->POKER : 20011 
+16/04 11:07:10 Read Thread Breaking
+16/04 11:07:10 Read Thread After while
+16/04 11:07:10 /////////////////////////////////////////////////////////////////
+16/04 11:07:10                         Start Poker                              
+16/04 11:07:10 /////////////////////////////////////////////////////////////////
+16/04 11:07:10 Start Read Thread
+16/04 11:07:10 Open Poker Client
+16/04 11:07:10 SDL->POKER : 20011 
+16/04 11:07:10 Read Thread Before ReadFile handle: 230
+16/04 11:07:18 Read Thread Breaking
+16/04 11:07:18 Read Thread After while
+16/04 11:08:23 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+16/04 11:08:23 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+16/04 11:08:23 ReadSdlsIPandPort : not defined port, use default = 7800
+16/04 11:08:23 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+16/04 11:08:23 switch(dwReqReply)
+16/04 11:08:23 OK
+16/04 11:08:24 SRV -> SDL : UpgradePeriod is - 1209600
+16/04 11:08:24 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.39-1000$@$
+16/04 11:08:24 SDL->POKER : 20010 
+16/04 11:08:24 Send to pipe failed!!!!
+16/04 11:08:25 Nothing to Update
+16/04 11:08:25 SDL->POKER : 20000 0
+16/04 11:08:25 Send to pipe failed!!!!
+16/04 11:08:26 /////////////////////////////////////////////////////////////////
+16/04 11:08:26                         Exit Poker                               
+16/04 11:08:26 /////////////////////////////////////////////////////////////////
+
+
+01/05 10:39:58 /////////////////////////////////////////////////////////////////
+01/05 10:39:58                         Start Poker                              
+01/05 10:39:58 /////////////////////////////////////////////////////////////////
+01/05 10:39:58 Start Read Thread
+01/05 10:39:58 Open Poker Client
+01/05 10:39:58 SDL->POKER : 20011 
+01/05 10:39:58 Read Thread Before ReadFile handle: 250
+01/05 10:40:09 Read Thread Breaking
+01/05 10:40:09 Read Thread After while
+01/05 10:40:26 /////////////////////////////////////////////////////////////////
+01/05 10:40:26                         Start Poker                              
+01/05 10:40:26 /////////////////////////////////////////////////////////////////
+01/05 10:40:26 Start Read Thread
+01/05 10:40:26 Read Thread Before ReadFile handle: 23c
+01/05 10:40:26 Open Poker Client
+01/05 10:40:26 SDL->POKER : 20011 
+01/05 10:41:47 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+01/05 10:41:47 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+01/05 10:41:47 ReadSdlsIPandPort : not defined port, use default = 7800
+01/05 10:41:47 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+01/05 10:41:47 switch(dwReqReply)
+01/05 10:41:47 OK
+01/05 10:41:48 SRV -> SDL : UpgradePeriod is - 1209600
+01/05 10:41:48 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.43-6000$@$
+01/05 10:41:48 SDL->POKER : 20010 
+01/05 10:41:49 Nothing to Update
+01/05 10:41:49 SDL->POKER : 20000 0
+01/05 10:41:50 /////////////////////////////////////////////////////////////////
+01/05 10:41:50                         Exit Poker                               
+01/05 10:41:50 /////////////////////////////////////////////////////////////////
+
+
+06/05 12:59:02 /////////////////////////////////////////////////////////////////
+06/05 12:59:02                         Start Poker                              
+06/05 12:59:02 /////////////////////////////////////////////////////////////////
+06/05 12:59:02 Start Read Thread
+06/05 12:59:02 Open Poker Client
+06/05 12:59:02 SDL->POKER : 20011 
+06/05 12:59:03 Read Thread Before ReadFile handle: 250
+06/05 12:59:32 Read Thread Breaking
+06/05 12:59:32 Read Thread After while
+06/05 13:00:21 ReadSdlsIPandPort : S_IP from registry : sdl.safe-installation.com
+06/05 13:00:21 ReadSdlsIPandPort : dns_name : sdl.safe-installation.com ; ip : 217.147.127.95
+06/05 13:00:21 ReadSdlsIPandPort : not defined port, use default = 7800
+06/05 13:00:21 ReadSdlsIPandPort : set SDL server IP = 217.147.127.95 , port =7800
+06/05 13:00:22 switch(dwReqReply)
+06/05 13:00:22 OK
+06/05 13:00:22 SRV -> SDL : UpgradePeriod is - 1209600
+06/05 13:00:22 SRV -> SDL : GetNewVerItems() - p-1-en-4-8.43-6000$@$
+06/05 13:00:23 SDL->POKER : 20010 
+06/05 13:00:23 Send to pipe failed!!!!
+06/05 13:00:23 Nothing to Update
+06/05 13:00:24 SDL->POKER : 20000 0
+06/05 13:00:24 Send to pipe failed!!!!
+06/05 13:00:24 /////////////////////////////////////////////////////////////////
+06/05 13:00:24                         Exit Poker                               
+06/05 13:00:24 /////////////////////////////////////////////////////////////////
+
+
